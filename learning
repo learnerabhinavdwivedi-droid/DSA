@@ -1,0 +1,48 @@
+# Data Structures & Algorithms in Java 🚀
+
+Welcome to my DSA learning repository! I am following **Kunal Kushwaha's Java + DSA Bootcamp** and committing to solving **at least 1 problem every day**.
+
+---
+
+## 🎯 Plan & Strategy
+* **Language:** Java ☕
+* **Primary Resource:** Kunal Kushwaha (Complete Java + DSA Course)
+* **Consistency Target:** Minimum 1 problem daily
+* **Goal:** Build strong problem-solving fundamentals, master core concepts, and stay consistent.
+
+---
+
+## 📅 Daily Problem Log
+
+| Date | Day | Topic | Problem Name / Link | Difficulty | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| YYYY-MM-DD | Day 1 | Basics / Flow of Program | Two Sum | Easy | ✅ |
+| YYYY-MM-DD | Day 2 | Arrays | Build Array from Permutation | Easy | ⏳ |
+
+---
+
+## 📌 Topic Checklist
+
+- [ ] **Flow of Program & Java Fundamentals**
+- [ ] **Conditionals, Loops & Switch Statements**
+- [ ] **Functions / Methods**
+- [ ] **Arrays & ArrayLists**
+- [ ] **Linear Search**
+- [ ] **Binary Search** (1D Arrays, 2D Arrays)
+- [ ] **Sorting Algorithms** (Bubble, Selection, Insertion, Cycle, Merge, Quick)
+- [ ] **Strings & StringBuilder**
+- [ ] **Bit Manipulation & Math for DSA**
+- [ ] **Recursion & Backtracking**
+- [ ] **Object-Oriented Programming (OOP)**
+- [ ] **Linked Lists** (Singly, Doubly, Circular)
+- [ ] **Stacks & Queues**
+- [ ] **Trees & Binary Search Trees**
+- [ ] **Heaps / Priority Queues**
+- [ ] **HashMaps & Sets**
+- [ ] **Graphs**
+- [ ] **Dynamic Programming**
+
+---
+
+## 🧠 Key Learnings & Patterns
+* *Add notes on common algorithms, time/space complexity tricks, or edge cases here as you learn!*
